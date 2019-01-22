@@ -16,3 +16,15 @@ To run:
 `python clean_ocr.py <folder with .tsv>`
 
 Outputs results to `data/processed_ocr/videoname`
+
+
+***
+
+### Requirements:
+
+```
+tqdm
+pandas
+cfuzzyset
+wordfreq
+```
