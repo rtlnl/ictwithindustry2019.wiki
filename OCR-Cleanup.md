@@ -23,8 +23,8 @@ Outputs results to `data/processed_ocr/videoname`
 ### Requirements:
 
 ```
-tqdm
-pandas
-cfuzzyset
-wordfreq
+tqdm==4.29.1
+pandas==0.23.4
+fuzzyset==0.0.16
+wordfreq==2.2.0
 ```
