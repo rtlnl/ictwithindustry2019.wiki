@@ -11,12 +11,15 @@ It cleans the OCR using the following steps:
   - Replace word with closer match to a dutch dictionary
     - If multiple words are detected, takes the average match ratio times the word frequency for each word. 
 
-To run:
+To run a single file:
 
 `python clean_ocr.py <folder with .tsv>`
 
 Outputs results to `data/processed_ocr/videoname`
 
+To run all files in a folder:
+
+`for filename in ../../data/RTLNieuws\ OCR/*; do (echo $filename) done | parallel -j 4 "python clean_ocr.py"`
 
 ***
 
